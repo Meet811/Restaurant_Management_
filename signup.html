@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color: rgb(248, 232, 217);">
+
+  <header class="header">
+    <div class="logo">
+      Tero Restro&Cafe
+      <img src="./images/" alt="" />
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Food Menu</a></li>
+        <li><a href="book.html">Book Table</a></li>
+      </ul>
+    </nav>
+    <div class="account">
+      <ul>
+        <li><a href="login.html" class="red_btn" style="padding: 10px 20px;">Login</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="home" style="padding-top: 100px;">
+    <div class="main_slide" style="justify-content: center; flex-direction: column; align-items: center;">
+      <h2 style="color: rgb(253,57,8); margin-bottom: 15px;">Create Your Account</h2>
+      <form id="signupForm"
+        style="background: white; padding: 30px 40px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.2); width: 320px;">
+        <input type="text" id="signupName" placeholder="Full Name" required
+          style="width:100%; padding:10px; margin-bottom:15px;">
+        <input type="email" id="signupEmail" placeholder="Email" required
+          style="width:100%; padding:10px; margin-bottom:15px;">
+        <input type="password" id="signupPassword" placeholder="Password" required
+          style="width:100%; padding:10px; margin-bottom:15px;">
+        <input type="password" id="signupConfirm" placeholder="Confirm Password" required
+          style="width:100%; padding:10px; margin-bottom:15px;">
+        <button type="submit" class="red_btn" style="width:100%; line-height:40px;">Sign Up</button>
+      </form>
+      <p style="margin-top:15px;">Already have an account? <a href="login.html" style="color:red;">Login</a></p>
+    </div>
+  </section>
+
+  <script src="auth.js"></script>
+</body>
+
+</html>
